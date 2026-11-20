@@ -1,0 +1,9 @@
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+.streamlit/
+

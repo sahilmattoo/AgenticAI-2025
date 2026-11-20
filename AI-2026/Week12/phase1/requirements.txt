@@ -1,0 +1,7 @@
+streamlit>=1.40.0
+python-dotenv>=1.0.0
+pydantic>=2.7.0
+langchain-openai>=0.3.33
+langchain-core>=0.3.76
+langchain-community>=0.3.24
+
