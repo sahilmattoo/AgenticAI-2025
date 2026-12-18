@@ -1,0 +1,55 @@
+[
+  {
+    "timestamp": "2026-11-29T18:05:12.029529",
+    "feedback": "Use bullet points",
+    "policy_before": {
+      "verbosity": "medium",
+      "tone": "neutral",
+      "structure": "narrative"
+    },
+    "policy_after": {
+      "verbosity": "medium",
+      "tone": "neutral",
+      "structure": "bulleted"
+    },
+    "applied_delta": {
+      "structure": "bulleted"
+    }
+  },
+  {
+    "timestamp": "2026-11-29T21:22:22.177253",
+    "feedback": "Shorter",
+    "policy_before": {
+      "verbosity": "medium",
+      "tone": "neutral",
+      "structure": "bulleted"
+    },
+    "policy_after": {
+      "verbosity": "short",
+      "tone": "neutral",
+      "structure": "bulleted"
+    },
+    "applied_delta": {
+      "verbosity": "short"
+    }
+  },
+  {
+    "timestamp": "2026-11-29T21:24:01.884350",
+    "feedback": "Medium, tone as casual and keep it narrative ",
+    "policy_before": {
+      "verbosity": "short",
+      "tone": "neutral",
+      "structure": "bulleted"
+    },
+    "policy_after": {
+      "verbosity": "medium",
+      "tone": "casual",
+      "structure": "narrative"
+    },
+    "applied_delta": {
+      "verbosity": "medium",
+      "tone": "casual",
+      "structure": "narrative"
+    }
+  }
+]
