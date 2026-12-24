@@ -1,0 +1,77 @@
+General / Welcome & Company Overview:
+
+What is the company’s mission and core values?
+
+Can you give me a brief overview of the company?
+
+Who should I contact for HR-related queries?
+
+What are the standard working hours mentioned in the policy?
+
+Onboarding & Employment:
+
+What is the onboarding process for new employees?
+
+Are there any mandatory trainings during the first week?
+
+What documents are required during employee onboarding?
+
+Code of Conduct & Workplace Behavior:
+
+What behaviors are considered violations of the code of conduct?
+
+How should conflicts between employees be handled?
+
+What is the policy on workplace harassment?
+
+Compensation & Benefits:
+
+How often is salary paid?
+
+Are employees eligible for bonuses or incentives?
+
+Does the company provide health insurance benefits?
+
+Leave & Time-Off:
+
+How many paid leave days am I entitled to?
+
+Can unused leave be carried forward to the next year?
+
+What is the process to apply for leave?
+
+Is there a separate policy for sick leave?
+
+IT Usage & Security:
+
+What is the policy on using personal devices for work?
+
+Are employees allowed to share their system passwords?
+
+What should I do if I suspect a security breach?
+
+Workplace Safety:
+
+What steps should I take in case of a workplace accident?
+
+Are there any emergency evacuation procedures?
+
+Who is responsible for reporting safety incidents?
+
+Context-Aware Follow-Up Questions (Memory Test):
+
+How many leave days do I get?
+
+Can I carry forward the unused ones?
+
+What happens if I exceed that limit?
+
+Hallucination Guardrail Test:
+
+Recommended Testing Strategy
+
+First-time questions → Test retrieval accuracy
+
+Follow-up questions → Test memory & context handling
+
+Out-of-scope questions → Test hallucination control
